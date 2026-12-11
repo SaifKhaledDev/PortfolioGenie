@@ -289,14 +289,13 @@ The project infographic summarizes the development stages:
 ## Team Members
 
 | Name | Role |
-| --- | --- |
-| سيف الدين خالد جمال | Team Leader |
-| عمر محمد فرج | Team Member |
-| عبدالستار محمد عبدالستار | Team Member |
-| محمد اشرف فؤاد | Team Member |
-| محمد اشرف صالحق | Team Member |
-| احمد مرعى عبد الجواد مصطفي | Team Member |
-
+|---|---|
+| Saif Khaled Gamal | Team Leader |
+| Omar Mohamed Farag | Team Member |
+| Abdelsttar Mohamed Abdelsttar | Team Member |
+| Mohamed Ashraf Fouad | Team Member |
+| Mohamed Ashraf Saleh | Team Member |
+| Ahmed Marei Abdel Gawad Mostafa | Team Member |
 ---
 
 <div align="center">
